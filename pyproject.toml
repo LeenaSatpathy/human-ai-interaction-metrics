@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hai-metrics"
+version = "0.1.0"
+description = "Measure human-AI interaction behaviors and adoption barriers from event logs."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "numpy>=1.24", "click>=8.0", "matplotlib>=3.6"]
+
+[project.scripts]
+hai-metrics = "hai_metrics.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
